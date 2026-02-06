@@ -1,0 +1,2 @@
+# GIT
+setting up Git
